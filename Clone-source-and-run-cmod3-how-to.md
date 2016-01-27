@@ -6,7 +6,7 @@ Step by step:
 git clone https://github.com/jllodra/cmod3.git
 ```
 
-This will create the directory "cmod3".
+This can take some time. It will create the directory "cmod3".
 
 ### Download dependencies
 
