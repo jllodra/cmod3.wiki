@@ -1,15 +1,12 @@
 Step by step:
 
-### Use git to clone the repository
+### Use git to clone the repository, or the download ZIP button from github.
 
 ```
-git clone https://github.com/jllodra/cmod3.git
-
-Output:
-
+git clone --depth 1 https://github.com/jllodra/cmod3.git
 ```
 
-This can take some time. It will create the directory "cmod3".
+It will create the directory "cmod3".
 
 ### Download and install dependencies
 
