@@ -39,8 +39,10 @@ For this to work, you have to install "bower" first (npm install -g bower).
 
 From http://nwjs.io/, I'm using version 0.12.3 (on OSX, but you can download the version for Win and Linux).
 
-I recommend unzipping it in a directory different than "cmod3", I myself have it one directory below (named cache):
+I recommend unzipping it in a directory different than "cmod3", I have it one directory below (named cache):
+
 ../cache/0.12.3/
+
 See the file "start.sh", this is the bash script that I use to start the program.
 
 ### Start cmod3
