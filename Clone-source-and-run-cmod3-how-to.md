@@ -18,12 +18,15 @@ cd cmod3/src
 npm install
 
 Output:
-
+cmod3@2.0.0 /Users/.../cmod3/src
+├─┬ download@4.4.3
+│ ├─┬ caw@1.2.0
+│ │ ├─┬ get-proxy@1.0.1
+...
 ```
 
 For this to work, you need to have "nodejs" installed. Npm is bundled with nodejs. There are a lot of ways to get nodejs, depending on your OS. Please take your time to find out and google what the best option is for you.
 
 ### ...
-
 
 
