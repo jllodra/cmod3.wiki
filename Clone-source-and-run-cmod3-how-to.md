@@ -14,7 +14,7 @@ This can take some time. It will create the directory "cmod3".
 ### Download dependencies
 
 ```
-cd cmod3
+cd cmod3/src
 npm install
 
 Output:
