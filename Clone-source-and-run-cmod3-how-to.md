@@ -54,6 +54,7 @@ Please, open an issue if you have any problem.
 ### Please note...
 
 * Ctrl+0 opens the developer console.
+* Comment lines 12 & 14 from index.html to make console.* messages appear.
 * The API key for modarchive is missing and is only bundled with cmod3 binaries, so you won't be able to browse modarchive (an exception happens, I should handle that)...
 * The official NW.JS comes without the mp3 decoding libraries (they are not opensource), you have to add them manually in order to be able to play Nectarine (otherwise you'll hear nothing)! Use google to find out how to do this.
 * Beside that... regular .IT/.XM/.S3M/.MOD playback has to work :)
